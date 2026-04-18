@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx --yes create-next-app@latest . --typescript --tailwind --app --eslint --src-dir --import-alias \"@/*\" --turbopack --use-npm --yes)",
+      "Bash(mv \"C:\\\\Users\\\\ADMIN\\\\Desktop\\\\claude-demo\\\\noodles-breakfast\\\\PLAN.md\" \"C:\\\\Users\\\\ADMIN\\\\Desktop\\\\claude-demo\\\\PLAN.md.bak\")",
+      "Bash(mv \"C:\\\\Users\\\\ADMIN\\\\Desktop\\\\claude-demo\\\\PLAN.md.bak\" \"C:\\\\Users\\\\ADMIN\\\\Desktop\\\\claude-demo\\\\noodles-breakfast\\\\PLAN.md\")"
+    ]
+  }
+}
